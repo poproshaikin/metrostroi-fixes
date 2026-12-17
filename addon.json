@@ -1,6 +1,6 @@
 {
 	"title": "Metrostroi Fixes",
-	"type": "tool",
-	"tags": ["fun", "realism"],
-	"ignore": ["*.md", ".git*"]
+	"type": "servercontent",
+	"tags": ["realism", "roleplay"],
+	"ignore": ["*.md", ".git*", "*.jpg", "workshop/*", "tools/*"]
 }
