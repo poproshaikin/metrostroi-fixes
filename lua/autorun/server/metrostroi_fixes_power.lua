@@ -85,12 +85,12 @@ local function install()
             M.Voltages[i] = math.max(0, voltage - (currents[i] or 0) * Rfeed)
         end
     end)
-    print("[Metrostroi perf] power supply calculation: one pass over the trains")
+    print("[Metrostroi fixes] power supply calculation: one pass over the trains")
     return true
 end
 
 -- After Metrostroi has registered its own hook (and its train class list)
-hook.Add("InitPostEntity", "MetrostroiPerf", function()
+hook.Add("InitPostEntity", "MetrostroiFixes_Power", function()
     timer.Simple(1, function()
         if not install() then timer.Simple(5, install) end
     end)
